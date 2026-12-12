@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FORM / ARCHIVE — an independent visual index of anime, animation, games, web design, and typography.">
+  <title>FORM / ARCHIVE — Independent Visual Index</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home">FORM<span>/</span>ARCHIVE</a>
+    <nav aria-label="Main navigation">
+      <a href="#archive">ARCHIVE</a>
+      <a href="#categories">DISCIPLINES</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+    <span class="top-note"><i></i> INDEPENDENT VISUAL INDEX</span>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-meta mono"><span>VOL. 001</span><span>ART / DESIGN / DIGITAL CULTURE</span><span>EST. 2026 — ONGOING</span></div>
+      <div class="hero-title-wrap">
+        <p class="eyebrow mono">A PERSONAL RESEARCH ARCHIVE</p>
+        <h1>FORM<span class="slash">/</span><br><span class="outline">ARCHIVE</span><span class="period">.</span></h1>
+      </div>
+      <div class="hero-foot">
+        <p>An evolving collection of visual ideas across anime, independent animation, games, web design, and typography.</p>
+        <a class="text-link" href="#archive">ENTER THE ARCHIVE <span>↘</span></a>
+      </div>
+      <div class="hero-stamp mono">FILE<br>NO. 001</div>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="section-head">
+        <div><p class="eyebrow mono">01 / THE COLLECTION</p><h2>Collected<br><em>references</em><span class="red">.</span></h2></div>
+        <p class="section-aside mono">A LIVING INDEX OF<br>THINGS WORTH STUDYING</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-wrap"><span class="mono">FIND</span><input id="search" type="search" placeholder="Search titles, creators, ideas..." autocomplete="off"><kbd>/</kbd></label>
+        <div class="filters" id="filters" aria-label="Filter by discipline">
+          <button class="filter active" data-category="All">ALL <sup>16</sup></button>
+          <button class="filter" data-category="Anime">ANIME</button>
+          <button class="filter" data-category="Indie Animation">INDIE ANIMATION</button>
+          <button class="filter" data-category="Game Design">GAME DESIGN</button>
+          <button class="filter" data-category="Web Design">WEB DESIGN</button>
+          <button class="filter" data-category="Typography">TYPOGRAPHY</button>
+        </div>
+      </div>
+
+      <div class="results-line mono"><span id="result-count">06 ENTRIES</span><span>SELECT A WORK TO OPEN ITS FILE ↗</span></div>
+      <div class="masonry" id="artwork-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No entries match that search. Try another term.</p>
+    </section>
+
+    <section class="discipline-section" id="categories">
+      <div class="section-head">
+        <div><p class="eyebrow mono">02 / THE INDEX</p><h2>Five ways<br>to <em>look.</em></h2></div>
+        <p class="section-aside mono">FOLLOW A THREAD.<br>MAKE A CONNECTION.</p>
+      </div>
+      <div class="discipline-list">
+        <button data-jump="Anime"><span class="discipline-no mono">01</span><span>Anime</span><span class="discipline-detail">DRAWN WORLDS / VISUAL STORYTELLING</span><b>↗</b></button>
+        <button data-jump="Indie Animation"><span class="discipline-no mono">02</span><span>Indie animation</span><span class="discipline-detail">EXPERIMENT / MOTION / PERSONAL VOICE</span><b>↗</b></button>
+        <button data-jump="Game Design"><span class="discipline-no mono">03</span><span>Game design</span><span class="discipline-detail">WORLDBUILDING / PLAY / INTERACTION</span><b>↗</b></button>
+        <button data-jump="Web Design"><span class="discipline-no mono">04</span><span>Web design</span><span class="discipline-detail">INTERFACE / SYSTEMS / EXPERIENCE</span><b>↗</b></button>
+        <button data-jump="Typography"><span class="discipline-no mono">05</span><span>Typography</span><span class="discipline-detail">LETTERFORMS / DISPLAY / EXPERIMENT</span><b>↗</b></button>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow mono">03 / WHY THIS ARCHIVE EXISTS</p>
+      <h2>LOOK CLOSER.<br><span>MAKE CONNECTIONS.</span></h2>
+      <div class="about-bottom">
+        <p>FORM / ARCHIVE is a personally curated collection for studying the images, artists, designers, and experiments that shape visual culture. Each entry is a starting point for looking deeper—not just saving something that looks good.</p>
+        <span class="about-mark mono">FA—001<br>OPEN / ALWAYS</span>
+      </div>
+    </section>
+  </main>
+
+  <section class="type-note"><p class="eyebrow mono">TYPE / RESOURCES</p><h2>FONT<br><em>REFERENCES.</em></h2><p>Four display-font references collected from DaFont. Open each archive file to visit its download page. Check the individual license before using a font outside personal study.</p><div class="type-links"><a href="https://www.dafont.com/oliver-3.font" target="_blank" rel="noopener">OLIVER 3 ↗</a><a href="https://www.dafont.com/pochirin.font" target="_blank" rel="noopener">POCHIRIN ↗</a><a href="https://www.dafont.com/typo-draft.font" target="_blank" rel="noopener">TYPO DRAFT ↗</a><a href="https://www.dafont.com/bongkar.font" target="_blank" rel="noopener">BONGKAR ↗</a></div></section>
+
+  <footer class="footer mono"><a href="#home">FORM/ARCHIVE ↑</a><span>AN INDEPENDENT VISUAL INDEX</span><span>© 2026</span></footer>
+
+  <dialog id="detail-dialog" class="detail-dialog">
+    <button class="dialog-close" aria-label="Close artwork details">×</button>
+    <div id="detail-content"></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
